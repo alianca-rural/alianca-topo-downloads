@@ -13,6 +13,10 @@ Os links trazem sempre a versão mais recente. Requer Windows de 64 bits. O aces
 
 O que mudou em cada versão está na [lista de versões](https://github.com/alianca-rural/alianca-topo-downloads/releases).
 
+## Aprenda a usar
+
+[**Assista ao tutorial**](https://drive.google.com/file/d/1y3tKYWLSAjt-_ZP5d8bTucK7qj9xZPkl/view) (vídeo de 4 minutos, abre sem login)
+
 ## O que o programa faz
 
 - Converte arquivos CHCNAV e South para RINEX
